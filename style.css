@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FONT IMPORT */
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+/* BODY STYLES */
+body {
+  background-color: hsl(0, 0%, 8%);
+  font-family: "Inter", sans-serif;
+  color: rgb(196, 193, 193);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+  border-radius: 12px;
+  text-align: center;
+  margin: 60px;
+  padding: 25px 30px;
+  background-color: hsl(0, 0%, 12%);
+  max-width: 400px;
+  width: 100%;
+}
+
+/* PROFILE PICTURE */
+.profile-picture {
+  width: 80px;
+  height: 80px;
+  border-radius: 60px;
+  margin-top: 10px;
+  transition: transform 0.3s ease;
+}
+
+.profile-picture:hover {
+  transform: scale(1.1); /* Slight zoom on hover */
+}
+
+/* TEXT STYLES */
+.name {
+  font-size: 22px;
+  padding-top: 12px;
+  color: white;
+  font-weight: 700;
+}
+
+.location {
+  color: hsl(75, 94%, 57%);
+  font-size: 13px;
+  padding-top: 5px;
+  font-weight: 600;
+}
+
+.about {
+  padding-top: 22px;
+  padding-bottom: 23px;
+  font-size: 12px;
+}
+
+/* BUTTON STYLES */
+.link-button {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  margin: auto;
+  padding: 13px;
+  width: 250px;
+  border-radius: 6px;
+  border: none;
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+/* Hover: turns green with black text */
+button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+}
+
+/* Focus: glowing outline */
+button:focus {
+  outline: 2px solid hsl(75, 94%, 57%);
+  outline-offset: 3px;
+  box-shadow: 0 0 10px hsl(75, 94%, 57%);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    margin: 20px auto;
+    padding: 20px;
+    width: 100%;
+  }
+
+  .profile-picture {
+    width: 70px;
+    height: 70px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  .name {
+    font-size: 20px;
+  }
+
+  .about {
+    font-size: 13px;
+  }
+}
